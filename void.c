@@ -17,6 +17,20 @@ void initialiser_plateau(char plateau[HAUTEUR][LARGEUR]) {
     int y_cible = rand() % (HAUTEUR - 2) + 1; 
     
     plateau[y_cible][x_cible] = CIBLE;
+
+    int x_joueur = rand() % (LARGEUR - 2) + 1; 
+    int y_joueur = rand() % (HAUTEUR - 2) + 1; 
+    
+    plateau[y_joueur][x_joueur] = JOUEUR;
+
+        plateau[y_cible][x_cible] = CIBLE;
+
+    int x_caisse = rand() % 6 + 2;
+    int y_caisse = rand() % 6 + 2;
+    printf("%d\n", x_caisse);
+    printf("%d\n", y_caisse);
+    
+    plateau[y_caisse][x_caisse] = CAISSE;
 }
 
 
